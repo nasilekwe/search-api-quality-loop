@@ -1,0 +1,214 @@
+[
+  {
+    "id": "control",
+    "baseline": {
+      "response": {
+        "search_metadata": {
+          "status": "Success"
+        },
+        "search_parameters": {
+          "engine": "google"
+        },
+        "organic_results": [
+          {
+            "position": 1,
+            "link": "https://example.invalid/a",
+            "title": "A"
+          },
+          {
+            "position": 2,
+            "link": "https://example.invalid/b",
+            "title": "B"
+          },
+          {
+            "position": 3,
+            "link": "https://example.invalid/c",
+            "title": "C"
+          }
+        ]
+      },
+      "latency_ms": 100,
+      "cost_units": 10
+    },
+    "candidate": {
+      "response": {
+        "search_metadata": {
+          "status": "Success"
+        },
+        "search_parameters": {
+          "engine": "google"
+        },
+        "organic_results": [
+          {
+            "position": 1,
+            "link": "https://example.invalid/a",
+            "title": "A"
+          },
+          {
+            "position": 2,
+            "link": "https://example.invalid/c",
+            "title": "C"
+          },
+          {
+            "position": 3,
+            "link": "https://example.invalid/b",
+            "title": "B"
+          }
+        ]
+      },
+      "latency_ms": 100,
+      "cost_units": 10
+    }
+  },
+  {
+    "id": "shape-drift",
+    "baseline": {
+      "response": {
+        "search_metadata": {
+          "status": "Success"
+        },
+        "search_parameters": {
+          "engine": "google"
+        },
+        "organic_results": [
+          {
+            "position": 1,
+            "link": "https://example.invalid/a",
+            "title": "A"
+          },
+          {
+            "position": 2,
+            "link": "https://example.invalid/b",
+            "title": "B"
+          },
+          {
+            "position": 3,
+            "link": "https://example.invalid/c",
+            "title": "C"
+          }
+        ]
+      },
+      "latency_ms": 100,
+      "cost_units": 10
+    },
+    "candidate": {
+      "response": {
+        "search_metadata": {
+          "status": "Success"
+        },
+        "search_parameters": {
+          "engine": "google"
+        },
+        "natural_results": [
+          {
+            "position": 1,
+            "link": "https://example.invalid/a",
+            "title": "A"
+          },
+          {
+            "position": 2,
+            "link": "https://example.invalid/b",
+            "title": "B"
+          },
+          {
+            "position": 3,
+            "link": "https://example.invalid/c",
+            "title": "C"
+          }
+        ]
+      },
+      "latency_ms": 100,
+      "cost_units": 10
+    }
+  },
+  {
+    "id": "quality-regression",
+    "baseline": {
+      "response": {
+        "search_metadata": {
+          "status": "Success"
+        },
+        "search_parameters": {
+          "engine": "google"
+        },
+        "organic_results": [
+          {
+            "position": 1,
+            "link": "https://example.invalid/a",
+            "title": "A"
+          },
+          {
+            "position": 2,
+            "link": "https://example.invalid/b",
+            "title": "B"
+          },
+          {
+            "position": 3,
+            "link": "https://example.invalid/c",
+            "title": "C"
+          }
+        ]
+      },
+      "latency_ms": 100,
+      "cost_units": 10
+    },
+    "candidate": {
+      "response": {
+        "search_metadata": {
+          "status": "Success"
+        },
+        "search_parameters": {
+          "engine": "google"
+        },
+        "organic_results": [
+          {
+            "position": 1,
+            "link": "https://example.invalid/a",
+            "title": "A"
+          },
+          {
+            "position": 2,
+            "link": "https://example.invalid/x",
+            "title": "X"
+          },
+          {
+            "position": 3,
+            "link": "https://example.invalid/y",
+            "title": "Y"
+          }
+        ]
+      },
+      "latency_ms": 165,
+      "cost_units": 13
+    }
+  },
+  {
+    "id": "expected-empty",
+    "baseline": {
+      "response": {
+        "search_metadata": {
+          "status": "Success"
+        },
+        "search_parameters": {
+          "engine": "google"
+        },
+        "organic_results": []
+      },
+      "latency_ms": 100,
+      "cost_units": 10
+    },
+    "candidate": {
+      "response": {
+        "search_metadata": {
+          "status": "Success"
+        },
+        "search_parameters": {
+          "engine": "google"
+        },
+        "organic_results": []
+      },
+      "latency_ms": 100,
+      "cost_units": 10
+    }
+  }
+]
